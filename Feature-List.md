@@ -10,7 +10,7 @@ to see the world.
 
    - Demo user functionality
 
-2. List items to sell
+### 2. List items to sell
 
    A logged in user will be able to:
 
@@ -19,7 +19,7 @@ to see the world.
    - edit the listing
    - delete the listing
 
-3. Purchase items from sellers
+### 3. Purchase items from sellers
 
    A logged in user will be able to:
 
@@ -30,8 +30,8 @@ to see the world.
 
 ## Bonus Features
 
-1. Seller Stats
+### 1. Seller Stats
 
    As a seller, I want to be able to view my seller stats.
 
-2. Add a predictive search functionality
+### 2. Add a predictive search functionality
