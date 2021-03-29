@@ -20,8 +20,6 @@ API routes that return JSON and that will be used by the frontend routes for acc
 
 Routes that return an HTML page that the user can interact with
 
-## [Front End Components](./front-end-components)
-
 ## [Production README](./production-readme)
 
 Discusses details about the application, the technologies used, and the team
