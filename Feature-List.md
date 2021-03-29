@@ -3,7 +3,7 @@
 A web application which helps your used outdoor gear get a second chance
 to see the world.
 
-1. Login/Signup
+### 1. Login/Signup
 
    As a user, I want to be able to signup and login to this application so that I can
    buy and sell new and used outdoor equipment.
