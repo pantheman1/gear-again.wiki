@@ -134,4 +134,4 @@
 
 ## Diagram Visual
 
-![Schema](https://i.postimg.cc/VvZV2MSj/db-schema.jpg)
+![Schema](https://i.postimg.cc/kgfmH43n/db-schema.jpg)
