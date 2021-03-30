@@ -1,6 +1,6 @@
 - Login/Signup: handled with modals
 - Home: `/`
-  - This will be for the main home route
+  - This will be for the main home page
 - Category Item listings: `/:category_id`
   - A user can click on a category to view all items which have that category
 - Profile: `/profile`
