@@ -28,6 +28,8 @@ to see the world.
    - update the quantity of that item
    - remove item from their cart
 
+### 4. Browsing capabilities
+
 ## Bonus Features
 
 ### 1. Seller Stats
