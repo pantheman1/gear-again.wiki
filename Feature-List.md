@@ -3,14 +3,14 @@
 A web application which helps your used outdoor gear get a second chance
 to see the world.
 
-### 1. Login/Signup
+1. Login/Signup
 
    As a user, I want to be able to signup and login to this application so that I can
    buy and sell new and used outdoor equipment.
 
    - Demo user functionality
 
-### 2. List items to sell
+2. List items to sell
 
    A logged in user will be able to:
 
@@ -19,7 +19,7 @@ to see the world.
    - edit the listing
    - delete the listing
 
-### 3. Purchase items from sellers
+3. Purchase items from sellers
 
    A logged in user will be able to:
 
@@ -28,11 +28,15 @@ to see the world.
    - update the quantity of that item
    - remove item from their cart
 
-### 4. Browsing capabilities
+4. Browsing capabilities
+
+- View a select number of products in each category on the home page
+- Click on categories to go to the specific category product listing page
+- View all products
 
 ## Bonus Features
 
-### 1. Seller Stats
+1. Seller Stats
 
    As a seller, I want to be able to view my seller stats.
 
@@ -40,4 +44,4 @@ to see the world.
 - See monthly revenue
 - See monthly estimated profit
 
-### 2. Add a predictive search functionality
+2. Add a predictive search functionality
