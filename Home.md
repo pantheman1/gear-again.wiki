@@ -12,7 +12,7 @@ User Stories
 
 Schema of the PostgresQL database
 
-## [API Routes & Store Details](./api-routes-&-store-details)
+## [Backend API Routes](./backend-api-routes)
 
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
 
