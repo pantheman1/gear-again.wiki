@@ -4,7 +4,7 @@
 | --------------- | -------------- | ----------------------------------- |
 | id              | integer        | Primary Key, Not Null               |
 | name            | string         | Not Null, 100 chars or less         |
-| username        | string         | Not Null, 50 chars or less          |
+| username        | string         | Not Null, 30 chars or less          |
 | photo           | string         | Nullable, 2000 chars or less        |
 | email           | string         | Not Null, Unique, 255 chars or less |
 | hashed_password | string.binary  | Not Null                            |
