@@ -121,10 +121,11 @@
 
 ## Photos
 
-| Attribute Name | Attribute Type | Constraints                |
-| -------------- | -------------- | -------------------------- |
-| id             | integer        | Primary Key, Not Null      |
-| name           | string         | Not Null, 50 chars or less |
+| Attribute Name | Attribute Type | Constraints                  |
+| -------------- | -------------- | ---------------------------- |
+| id             | integer        | Primary Key, Not Null        |
+| url            | string         | Nullable, 1000 chars or less |
+| item_id        | integer        | Foreign Key, Not Null        |
 
 ### Model Associations:
 
