@@ -99,8 +99,6 @@
 | -------------- | -------------- | -------------------------- |
 | id             | integer        | Primary Key, Not Null      |
 | name           | string         | Not Null, 50 chars or less |
-| createdAt      | datetime       | Not Null                   |
-| updatedAt      | datetime       | Not Null                   |
 
 ### Model Associations:
 
@@ -114,8 +112,6 @@
 | -------------- | -------------- | -------------------------- |
 | id             | integer        | Primary Key, Not Null      |
 | name           | string         | Not Null, 50 chars or less |
-| createdAt      | datetime       | Not Null                   |
-| updatedAt      | datetime       | Not Null                   |
 
 ### Model Associations:
 
@@ -129,24 +125,6 @@
 | -------------- | -------------- | -------------------------- |
 | id             | integer        | Primary Key, Not Null      |
 | name           | string         | Not Null, 50 chars or less |
-| createdAt      | datetime       | Not Null                   |
-| updatedAt      | datetime       | Not Null                   |
-
-### Model Associations:
-
-- `Photos` `belongs-to` `Items`
-
----
-
-## Photos
-
-| Attribute Name | Attribute Type | Constraints                  |
-| -------------- | -------------- | ---------------------------- |
-| id             | integer        | Primary Key, Not Null        |
-| name           | string         | Not Null, 2000 chars or less |
-| items_id       | integer        | Foreign Key, Not Null        |
-| createdAt      | datetime       | Not Null                     |
-| updatedAt      | datetime       | Not Null                     |
 
 ### Model Associations:
 
