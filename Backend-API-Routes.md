@@ -1,5 +1,7 @@
 ## Users
 
+- /users
+
 - Get User: GET `/api/users`
 - Login: POST `/api/session`
 - Sign-up: POST `/api/users`
