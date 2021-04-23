@@ -1,40 +1,52 @@
 ## Users
 
-| Attribute Name | Attribute Type | Constraints                         |
-| -------------- | -------------- | ----------------------------------- |
-| id             | integer        | Primary Key, Not Null               |
-| name           | string         | Not Null, 100 chars or less         |
-| username       | string         | Not Null, 30 chars or less          |
-| photo          | string         | Nullable, 2000 chars or less        |
-| email          | string         | Not Null, Unique, 255 chars or less |
-| hashedPassword | string.binary  | Not Null                            |
-| createdAt      | datetime       | Not Null                            |
-| updatedAt      | datetime       | Not Null                            |
+| Attribute Name    | Attribute Type | Constraints                         |
+| ----------------- | -------------- | ----------------------------------- |
+| id                | integer        | Primary Key, Not Null               |
+| name              | string         | Not Null, 100 chars or less         |
+| username          | string         | Not Null, 30 chars or less          |
+| profileImageUrl   | string         | Nullable, 2000 chars or less        |
+| bio               | text           | Nullable                            |
+| shipStreetAddress | string         | Nullable                            |
+| shipCityAddress   | string         | Nullable                            |
+| shipStateAddress  | string         | Nullable                            |
+| shipZip           | Integer        | Nullable                            |
+| billStreetAddress | string         | Nullable                            |
+| billCityAddress   | string         | Nullable                            |
+| billStateAddress  | string         | Nullable                            |
+| billZip           | Integer        | Nullable                            |
+| email             | string         | Not Null, Unique, 255 chars or less |
+| hashedPassword    | string.binary  | Not Null                            |
+| createdAt         | datetime       | Not Null                            |
+| updatedAt         | datetime       | Not Null                            |
 
 ### Model Associations:
 
 - Unique index on `[email]`
 - `users` has a `one-to-many` `orders` association.
 - `users` has a `one-to-many` `items` association.
+- `users` has a `one-to-one` `carts` association.
 
 ---
 
 ## Orders
 
-| Attribute Name   | Attribute Type | Constraints           |
-| ---------------- | -------------- | --------------------- |
-| id               | integer        | Primary Key, Not Null |
-| userId           | integer        | Foreign Key, Not Null |
-| total            | integer        | Not Null              |
-| shipping address | string         | Not Null              |
-| billing address  | string         | Not Null              |
-| createdAt        | datetime       | Not Null              |
-| updatedAt        | datetime       | Not Null              |
+| Attribute Name | Attribute Type | Constraints           |
+| -------------- | -------------- | --------------------- |
+| id             | integer        | Primary Key, Not Null |
+| userId         | integer        | Foreign Key, Not Null |
+| total          | decimal        | Not Null              |
+| tax            | decimal        | Not Null              |
+| shipping       | decimal        | Not Null              |
+| createdAt      | datetime       | Not Null              |
+| updatedAt      | datetime       | Not Null              |
 
 ### Model Associations:
 
 - `orders` `belongs-to` `users`
 - `orders` has a `one-to-many` `orderDetails` association.
+
+---
 
 ## OrderDetails
 
@@ -49,6 +61,8 @@
 - `orderDetails` `belongs-to` `orders`
 - `orderDetails` `belongs-to` `items`
 
+---
+
 ## Items
 
 | Attribute Name | Attribute Type | Constraints                 |
@@ -57,11 +71,12 @@
 | title          | string         | Not Null, 255 chars or less |
 | brand          | string         | Nullable, 50 chars or less  |
 | size           | string         | Not Null, 30 chars or less  |
-| price          | integer        | Not Null                    |
-| cost           | integer        | Nullable                    |
+| price          | decimal        | Not Null                    |
+| cost           | decimal        | Nullable                    |
+| weight         | decimal        | Not Null                    |
 | description    | text           | Nullable                    |
 | isSold         | boolean        | Not Null, Default=False     |
-| orderId        | integer        | Foreign Key, Not Null       |
+| orderId        | integer        | Nullable, Foreign Key       |
 | userId         | integer        | Foreign Key, Not Null       |
 | categoryId     | integer        | Foreign Key, Not Null       |
 | conditionId    | integer        | Foreign Key, Not Null       |
@@ -80,12 +95,27 @@
 
 ---
 
+## CartDetails
+
+| Attribute Name | Attribute Type | Constraints           |
+| -------------- | -------------- | --------------------- |
+| id             | integer        | Primary Key, Not Null |
+| userId         | integer        | Foreign Key, Not Null |
+| itemId         | integer        | Foreign Key, Not Null |
+
+### Model Associations:
+
+- `cartDetails` `belongs-to` `users`
+- `cartDetails` `belongs-to` `items`
+
+---
+
 ## Categories
 
-| Attribute Name | Attribute Type | Constraints                |
-| -------------- | -------------- | -------------------------- |
-| id             | integer        | Primary Key, Not Null      |
-| name           | string         | Not Null, 50 chars or less |
+| Attribute Name | Attribute Type | Constraints           |
+| -------------- | -------------- | --------------------- |
+| id             | integer        | Primary Key, Not Null |
+| name           | enum           | Not Null              |
 
 ### Model Associations:
 
@@ -95,10 +125,10 @@
 
 ## Conditions
 
-| Attribute Name | Attribute Type | Constraints                |
-| -------------- | -------------- | -------------------------- |
-| id             | integer        | Primary Key, Not Null      |
-| name           | string         | Not Null, 50 chars or less |
+| Attribute Name | Attribute Type | Constraints           |
+| -------------- | -------------- | --------------------- |
+| id             | integer        | Primary Key, Not Null |
+| name           | enum           | Not Null              |
 
 ### Model Associations:
 
@@ -108,10 +138,10 @@
 
 ## Gender
 
-| Attribute Name | Attribute Type | Constraints                |
-| -------------- | -------------- | -------------------------- |
-| id             | integer        | Primary Key, Not Null      |
-| name           | string         | Not Null, 50 chars or less |
+| Attribute Name | Attribute Type | Constraints           |
+| -------------- | -------------- | --------------------- |
+| id             | integer        | Primary Key, Not Null |
+| name           | enum           | Not Null              |
 
 ### Model Associations:
 
@@ -135,4 +165,4 @@
 
 ## Diagram Visual
 
-![Schema](https://i.postimg.cc/g0JBn8z1/db-schema.jpg)
+![Schema](https://i.postimg.cc/fRknjh7Y/db-schema.jpg)
