@@ -10,6 +10,8 @@ https://gearagain.herokuapp.com
 
 GearAgain is an app for people who love the outdoors, and love to find great deals on outdoor equipment. Users can sign up and immediately start shopping for used outdoor items. A user can even list old (or new) items on the site and make a little money!
 
+### Table of Contents
+
 Here is a quick rundown of how this document is laid out:
 
 1. [Tech Stack](#tech-stack)
