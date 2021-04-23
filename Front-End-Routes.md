@@ -1,4 +1,5 @@
-- Login/Signup: handled with modals
+- Login: `/login`
+- Signup: `/signup`
 - Home: `/`
   - This will be for the main home page
 - Category Item listings: `/categories/:id`
@@ -7,3 +8,11 @@
   - This is the user's profile page
 - Item Details: `/items/:id`
   - A user can view a specific item's details
+- Cart: `/cart`
+  - A user can view their cart items
+- Checkout: `/cart/checkout`
+  - Checkout page
+- Create Listing: `/profile/sell`
+  - A user can create a new product listing
+- Update Listing: `/:id/:id/edit`
+  - A user can edit their listing
