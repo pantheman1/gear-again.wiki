@@ -24,7 +24,7 @@ Here is a quick rundown of how this document is laid out:
 5. [API routes](#api-routes)
 6. [Available Scripts](#available-scripts)
 
-### Tech Stack
+## Tech Stack
 
 - React
 - Redux
@@ -56,11 +56,11 @@ Here is a quick rundown of how this document is laid out:
 - Users can add any items to their cart that they have not listed for sale.
 - Once inside the cart, the users can walk through the purchase process.
 
-### Database Schema
+## Database Schema
 
 <p align="center"><img src="https://i.postimg.cc/fRknjh7Y/db-schema.jpg" /></p>
 
-### Frontend Routes
+## Frontend Routes
 
 - Login: `/login`
 - Signup: `/signup`
@@ -81,7 +81,7 @@ Here is a quick rundown of how this document is laid out:
 - Update Listing: `/:id/:id/edit`
   - A user can edit their listing
 
-### API routes
+## API routes
 
 #### Users
 
